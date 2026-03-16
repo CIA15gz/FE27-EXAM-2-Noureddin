@@ -1,0 +1,61 @@
+.header {
+  background-color: #f8f9fa;
+  padding: 20px;
+  text-align: center;
+}
+
+.nav {
+  background-color: #572323;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.travel {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  background-color: #ff0000;
+}
+
+.footer {
+  background-color: hsl(0, 100%, 50%);
+  color: #ffffff;
+  font-weight: bold;
+  padding: 10px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.sort {
+  display: flex;
+  justify-content: center;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.sort button {
+  background-color: #ff0000;
+  color: #ffffff;
+  border: none;
+  font-weight: bold;
+  padding: 10px 20px;
+}
+
+.travel {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+body {
+  background: #121212 !important;
+}
